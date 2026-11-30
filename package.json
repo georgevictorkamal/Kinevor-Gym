@@ -23,7 +23,7 @@
     "demo:down": "docker compose -f deploy/demo/docker-compose.yml down --remove-orphans"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
-    "@playwright/test": "1.65.0"
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.1"
   }
 }
